@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-labelledby="t d">
-  <title id="t">Kaathihan Luxmachandran, engineer working on Azure security</title>
+  <title id="t">Kaathihan Luxmachandran, security engineer across cloud, Microsoft 365 and on-prem</title>
   <desc id="d">A Microsoft Sentinel query counting incidents on an Azure honeynet: 271 while exposed, 0 after hardening.</desc>
   <style>
     text { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 15px; fill: #E3E9F0; }
@@ -17,7 +17,7 @@
   </style>
   <rect width="880" height="300" rx="10" fill="#0D1B2A"/>
   <text x="40" y="62" class="name">Kaathihan Luxmachandran</text>
-  <text x="40" y="90" class="role">engineer working on Azure security, detection and hardening</text>
+  <text x="40" y="90" class="role">security engineer: cloud, Microsoft 365 and on-prem</text>
   <line x1="40" y1="114" x2="840" y2="114" stroke="#1E3045" stroke-width="1"/>
 
   <text x="40" y="148" class="dim">// Azure honeynet, 24 h windows, Microsoft Sentinel</text>

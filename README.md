@@ -3,11 +3,38 @@
   <img alt="Kaathihan Luxmachandran. A Sentinel query on an Azure honeynet returns 271 incidents while exposed and 0 after hardening." src="assets/banner-light.svg" width="100%">
 </picture>
 
-I like security work I can measure. In my Azure honeynet I left the environment open to the internet, counted what hit it, hardened it, and counted again. I bring the same habits to everything else I build: secrets stay out of the repo, setup steps actually work, and every number can be checked.
+I started out writing software. Security kept pulling me in, so I moved into IT support at managed service providers. I worked my way up to senior there, and now I spend my time on cybersecurity. That covers incident response, hardening, and keeping identity, email and endpoints locked down across cloud, Microsoft 365 and on-prem.
 
-I'm an engineer moving into a security lead role. [LinkedIn](https://www.linkedin.com/in/kaathihan/)
+Because I've worked with MSP clients in many different industries, I've seen how organisations actually get compromised, and I've had to clean it up on their real infrastructure, not just in a lab. I also research attacks on my own time and test what I learn in environments I build myself.
+
+[LinkedIn](https://www.linkedin.com/in/kaathihan/)
+
+## How I got here
+
+```text
+$ git log --oneline career
+security    incident response, hardening baselines, vulnerability management
+senior      escalation point for MSP clients across sectors; cloud, M365, on-prem
+support     MSP service desk: users, endpoints, networks, everything in between
+init        B.Sc. Computer Science; Java, web, mobile and data projects
+```
+
+## What I handle
+
+| Area | Day-to-day work |
+| --- | --- |
+| Identity and access | Entra ID, Conditional Access, MFA and SSO, Active Directory, Group Policy, hybrid identity with Entra Connect |
+| Email security | Exchange Online, SPF / DKIM / DMARC, phishing triage, business email compromise response |
+| Endpoints | Intune enrolment, compliance and app deployment, Microsoft Defender for Endpoint |
+| Detection and response | Defender XDR incident triage, Microsoft Sentinel, KQL, compromised-account and malware containment |
+| Hardening and risk | Security baselines and audits, vulnerability scanning, patch programs, risk-based prioritisation |
+| Infrastructure | Windows Server, networking and firewalls, VLANs and VPNs, virtualisation, backup and disaster recovery |
+| Cloud | Azure (VNets, NSGs, Private Endpoints, Key Vault), tenant and on-prem-to-cloud migrations, Cloudflare Workers |
+| Code | Python, JavaScript, Java, Node/Express, Vue, Flutter/Dart, R, GitHub Actions |
 
 ## Featured work
+
+Most of my day job happens inside client tenants I can't publish. These are the projects I can share.
 
 ### [Azure SOC + Honeynet](https://github.com/Kaathihan/Azure-SOC-HoneyNet)
 
@@ -38,17 +65,6 @@ I'm an engineer moving into a security lead role. [LinkedIn](https://www.linkedi
 - [Fantasy football analysis](https://github.com/Kaathihan/Yearly-Fantasy-Football-Analysis): volume and volatility across NFL seasons with pandas and matplotlib.
 
 </details>
-
-## What I work with
-
-| Area | Tools I've used in real projects |
-| --- | --- |
-| Detection and response | Microsoft Sentinel, Log Analytics (KQL), Defender for Cloud |
-| Hardening and access | NSGs, host firewalls, ACLs, Private Endpoints, Key Vault, Active Directory, file permissions |
-| Cloud and edge | Azure (VNets, VMs, Storage), Cloudflare Workers + KV, DigitalOcean, Firebase |
-| Automation | Python, JavaScript, shell scripting, GitHub Actions |
-| Application code | Java, Node/Express, Vue, Flutter/Dart, R |
-| Platforms | Windows, Linux, macOS |
 
 ## Credentials
 
