@@ -1,55 +1,64 @@
-<h1>Hi, I'm Kaathihan Luxmachandran! <br/><a href="http://github.com/kaathihan">Cybersecurity Professional</a>, <a href="https://www.linkedin.com/in/kaathihan/">Tech Enthusiast</a></h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Kaathihan Luxmachandran. A Sentinel query on an Azure honeynet returns 271 incidents while exposed and 0 after hardening." src="assets/banner-light.svg" width="100%">
+</picture>
 
-<h2>👨🏽‍💻 Information Technology Projects:</h2>
+I like security work I can measure. In my Azure honeynet I left the environment open to the internet, counted what hit it, hardened it, and counted again. I bring the same habits to everything else I build: secrets stay out of the repo, setup steps actually work, and every number can be checked.
 
-- <b>Building a SOC + Honeynet in Azure (Live Traffic)</b>
-  - [Azure-SOC-HoneyNet](https://github.com/Kaathihan/Azure-SOC-HoneyNet/)
+I'm an engineer moving into a security lead role. [LinkedIn](https://www.linkedin.com/in/kaathihan/)
 
-<h2>🖥️ Software Development Projects:</h2>
+## Featured work
 
-- <b>Web Wizardry: Crafting Dynamic Web Applications</b>
-  - [Web-App-Development](https://github.com/Kaathihan/Web-App-Development)
-- <b>Data Dynamics: Manipulating Data with R</b>
-  - [Data-Manipulation-Using-R](https://github.com/Kaathihan/Data-Manipulation-Using-R)
-- <b>EasyMed: Streamlining Medical Management</b>
-  - [EasyMed](https://github.com/Kaathihan/EasyMed)
-- <b>Fantasy Insights: Yearly Fantasy Football Analysis</b>
-  - [Yearly-Fantasy-Football-Analysis](https://github.com/Kaathihan/Yearly-Fantasy-Football-Analysis)
-- <b>Anonymous Connect: Secure Chat Software</b>
-  - [Anonymous-Chat-Software](https://github.com/Kaathihan/Anonymous-Chat-Software)
-<h2>📚 Education and Certifications</h2>
+### [Azure SOC + Honeynet](https://github.com/Kaathihan/Azure-SOC-HoneyNet)
 
-- Pursuing a Master's in Cybersecurity and Information Assurance at Western Governors University.
-- Bachelor's of Science in Computer Science from the University of Ontario Institute of Technology.
-- Certified Cybersecurity Analyst (LeveldCareers) and Google Cybersecurity Professional.
+**Problem:** what does leaving cloud resources open to the internet actually cost?\
+**What I did:** I built a honeynet of 2 Windows VMs, a Linux VM, Key Vault and Storage, all logging into Log Analytics with Microsoft Sentinel on top. I ran it fully exposed for 24 hours, then locked it down with NSGs, host firewalls and Private Endpoints and ran it for another 24.\
+**Result:** Sentinel incidents went from 271 to 0, malicious inbound flows from 490 to 0, and Linux syslog volume from 10,345 events to 23.\
+**Stack:** Microsoft Sentinel, Log Analytics, Defender for Cloud, NSGs, Private Endpoints, Key Vault
 
-<h2>🔧 Skills and Technologies</h2>
+### [Hoppy Critters](https://github.com/Kaathihan/Hoppy-Critters)
 
-- Microsoft Office Suite, Help Desk, Ticketing System
-- Network Security Groups, Firewalls, ACLs (Access Control Lists)
-- Virtual Machines, Virtual Networks, Cloud Computing
-- Active Directory, File Permissions, Windows 10, SIEM
-- Linux, MacOS, Enterprise Network Security, Systems and Application Security
+**Problem:** my niece can't read yet, and she tunes out anything that feels like homework. I also wanted family members to be able to play it on their phones without it being public.\
+**What I did:** I built a no-build, offline browser arcade with spoken prompts and quietly adaptive maths. For family sharing it sits behind my own Cloudflare Worker with a passcode gate, HttpOnly/Secure cookies, timing-safe token checks, security headers and `noindex`. Secrets live in Worker bindings, never in the repo.\
+**Stack:** JavaScript (Canvas, Web Audio), Cloudflare Workers + KV, Python tooling, 9 unit test suites
 
-<h2> 🤳 Connect with me:</h2>
+### [Anonymous Chat](https://github.com/Kaathihan/Anonymous-Chat-Software)
 
-[<img align="left" alt="Kaathihan Luxmachandran | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="Kaathihan Luxmachandran | GitHub" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/github.svg" />][github]
+**Problem:** a university project on multi-client socket programming.\
+**What I did:** I built a threaded Java server with JavaFX clients, a shared room and direct messages. I've since added the Gradle build and CI it was missing, plus a plain list of its weak spots: no TLS, and identity is just a display name.\
+**Stack:** Java 17, JavaFX, TCP sockets, Gradle, GitHub Actions
 
-[linkedin]: https://www.linkedin.com/in/kaathihan/
-[github]: http://github.com/kaathihan
+<details>
+<summary>Other projects</summary>
 
-<!--
-**kaathihan/kaathihan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- [Phonics Critters](https://github.com/Kaathihan/Phonics-Critters): companion letter-sounds game, tap-first with an optional mic. JavaScript, Web Audio.
+- [Post-It](https://github.com/Kaathihan/Web-App-Development): social posting app, team project. Vue 3, Express, Passport, MongoDB, DigitalOcean.
+- [EasyMed](https://github.com/Kaathihan/EasyMed): medication reminder app, team project. Flutter, Firebase, Google Maps.
+- [Renewable energy in R](https://github.com/Kaathihan/Data-Manipulation-Using-R): World Bank data reshaped and mapped with tidyverse and sf.
+- [Fantasy football analysis](https://github.com/Kaathihan/Yearly-Fantasy-Football-Analysis): volume and volatility across NFL seasons with pandas and matplotlib.
 
-Here are some ideas to get you started:
+</details>
 
-- 🔭 I’m currently working on enhancing my cybersecurity skills.
-- 🌱 I’m currently learning advanced network security techniques.
-- 👯 I’m looking to collaborate on cybersecurity projects.
-- 🤔 I’m looking for help with expanding my professional network.
-- 💬 Ask me about my experience in real estate data security.
-- 📫 How to reach me: Kaathihan.Lux@gmail.com
-- 😄 Pronouns: He/Him
-- ⚡ Fun fact: I have a background in real estate investment management.
--->
+## What I work with
+
+| Area | Tools I've used in real projects |
+| --- | --- |
+| Detection and response | Microsoft Sentinel, Log Analytics (KQL), Defender for Cloud |
+| Hardening and access | NSGs, host firewalls, ACLs, Private Endpoints, Key Vault, Active Directory, file permissions |
+| Cloud and edge | Azure (VNets, VMs, Storage), Cloudflare Workers + KV, DigitalOcean, Firebase |
+| Automation | Python, JavaScript, shell scripting, GitHub Actions |
+| Application code | Java, Node/Express, Vue, Flutter/Dart, R |
+| Platforms | Windows, Linux, macOS |
+
+## Credentials
+
+- M.S. Cybersecurity and Information Assurance, Western Governors University
+- B.Sc. Computer Science, Ontario Tech University
+- Google Cybersecurity Professional Certificate
+
+## Recently pushed
+
+<!-- recent:start -->
+<!-- recent:end -->
+
+<sub>Updated daily by a [small workflow](.github/workflows/recent-activity.yml) in this repo. The banner is a static SVG checked into the repo, so nothing here relies on third-party stat services.</sub>

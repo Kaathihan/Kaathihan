@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-labelledby="t d">
+  <title id="t">Kaathihan Luxmachandran, engineer working on Azure security</title>
+  <desc id="d">A Microsoft Sentinel query counting incidents on an Azure honeynet: 271 while exposed, 0 after hardening.</desc>
+  <style>
+    text { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 15px; fill: #E3E9F0; }
+    .name { font-size: 30px; font-weight: 700; letter-spacing: -0.5px; }
+    .role { font-size: 16px; fill: #7F92A8; }
+    .dim { fill: #7F92A8; }
+    .kw { fill: #F0B44C; }
+    .res { font-size: 22px; font-weight: 700; }
+    .big { font-size: 40px; font-weight: 700; }
+    .hot { fill: #F0B44C; }
+    .ok { fill: #8FD3B6; }
+    .cursor { fill: #8FD3B6; animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+  </style>
+  <rect width="880" height="300" rx="10" fill="#0D1B2A"/>
+  <text x="40" y="62" class="name">Kaathihan Luxmachandran</text>
+  <text x="40" y="90" class="role">engineer working on Azure security, detection and hardening</text>
+  <line x1="40" y1="114" x2="840" y2="114" stroke="#1E3045" stroke-width="1"/>
+
+  <text x="40" y="148" class="dim">// Azure honeynet, 24 h windows, Microsoft Sentinel</text>
+  <text x="40" y="180"><tspan class="kw">SecurityIncident</tspan> | <tspan class="kw">where</tspan> TimeGenerated between (exposed)  | <tspan class="kw">count</tspan></text>
+  <text x="840" y="181" class="res hot" text-anchor="end">271</text>
+  <text x="40" y="212"><tspan class="kw">SecurityIncident</tspan> | <tspan class="kw">where</tspan> TimeGenerated between (hardened) | <tspan class="kw">count</tspan></text>
+  <text x="840" y="213" class="res ok" text-anchor="end">0</text>
+
+  <text x="40" y="262" class="dim">$ whoami --short</text>
+  <text x="40" y="284">I expose it, watch what hits it, then lock it down.<tspan class="cursor">▍</tspan></text>
+</svg>
