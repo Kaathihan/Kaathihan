@@ -26,7 +26,7 @@ jobs:
           if git diff --quiet README.md; then
             echo "No changes"; exit 0
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Kaathihan Luxmachandran"
+          git config user.email "55812803+Kaathihan@users.noreply.github.com"
           git commit -am "Refresh recent activity"
           git push
