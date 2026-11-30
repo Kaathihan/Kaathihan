@@ -59,11 +59,11 @@ I'm an engineer moving into a security lead role. [LinkedIn](https://www.linkedi
 ## Recently pushed
 
 <!-- recent:start -->
+- `2026-11-30` [**Anonymous-Chat-Software**](https://github.com/Kaathihan/Anonymous-Chat-Software): [Allow manual CI runs](https://github.com/Kaathihan/Anonymous-Chat-Software/commit/dfeef3dabd747e6457a27f6ed2507e775473b6eb)
+- `2026-11-30` [**Phonics-Critters**](https://github.com/Kaathihan/Phonics-Critters): [Allow flat js/*.js paths in worker and add deploy User-Agent](https://github.com/Kaathihan/Phonics-Critters/commit/793f2d3885fa19eac2afcbc9369cdf6e131fe468)
 - `2026-11-30` [**EasyMed**](https://github.com/Kaathihan/EasyMed): [Move API keys and Firebase config out of source control](https://github.com/Kaathihan/EasyMed/commit/db5aa24f66ca65b981977e969b0e9fcef6a93c74)
 - `2026-11-30` [**Web-App-Development**](https://github.com/Kaathihan/Web-App-Development): [Remove committed MongoDB credentials, add .env.example](https://github.com/Kaathihan/Web-App-Development/commit/b521a1136500646ca63737642cceb8f903153e07)
 - `2026-11-30` [**Yearly-Fantasy-Football-Analysis**](https://github.com/Kaathihan/Yearly-Fantasy-Football-Analysis): [Fix broken code fences and setup steps in README](https://github.com/Kaathihan/Yearly-Fantasy-Football-Analysis/commit/7b5cd1616b770c8e51942258fb6506632342ac58)
-- `2026-11-30` [**Data-Manipulation-Using-R**](https://github.com/Kaathihan/Data-Manipulation-Using-R): [Make the report reproducible: relative data path and accurate setup ste…](https://github.com/Kaathihan/Data-Manipulation-Using-R/commit/c0583f69c30fdcec010c3ee8edb5998918dc3741)
-- `2026-11-30` [**Anonymous-Chat-Software**](https://github.com/Kaathihan/Anonymous-Chat-Software): [Add Gradle build with wrapper, CI workflow, and working setup steps](https://github.com/Kaathihan/Anonymous-Chat-Software/commit/d55f669033bbbe81dac8626c0e030eccea5095bc)
 <!-- recent:end -->
 
 <sub>Updated daily by a [small workflow](.github/workflows/recent-activity.yml) in this repo. The banner is a static SVG checked into the repo, so nothing here relies on third-party stat services.</sub>
