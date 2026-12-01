@@ -89,3 +89,7 @@ Most of my day job happens inside client tenants I can't publish. These are the 
 <!-- recent:end -->
 
 <sub>Updated daily by a [small workflow](.github/workflows/recent-activity.yml) in this repo. The banner is a static SVG checked into the repo, so nothing here relies on third-party stat services.</sub>
+
+## Security
+
+How this project is secured, its known limits, and how to report a vulnerability privately: [SECURITY.md](SECURITY.md).

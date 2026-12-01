@@ -5,8 +5,7 @@ on:
     - cron: "17 9 * * *"   # daily, 09:17 UTC
   workflow_dispatch:
 
-permissions:
-  contents: write
+permissions: {}   # deny by default; each job requests only what it needs
 
 concurrency:
   group: recent-activity
@@ -14,14 +13,22 @@ concurrency:
 
 jobs:
   update:
+    name: update
+    permissions:
+      contents: write   # commit the refreshed README
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false   # token is passed only to the push step below
       - name: Refresh recent activity block
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/update_recent.py
       - name: Commit if changed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if git diff --quiet README.md; then
             echo "No changes"; exit 0
@@ -29,4 +36,4 @@ jobs:
           git config user.name "Kaathihan Luxmachandran"
           git config user.email "55812803+Kaathihan@users.noreply.github.com"
           git commit -am "Refresh recent activity"
-          git push
+          git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main
