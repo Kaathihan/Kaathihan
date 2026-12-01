@@ -27,10 +27,17 @@ init        B.Sc. Computer Science; Java, web, mobile and data projects
 | Email security | Exchange Online, SPF / DKIM / DMARC, phishing triage, business email compromise response |
 | Endpoints | Intune enrolment, compliance and app deployment, Microsoft Defender for Endpoint |
 | Detection and response | Defender XDR incident triage, Microsoft Sentinel, KQL, compromised-account and malware containment |
+| Purple team & AppSec | Detection-as-code (MITRE ATT&CK coverage, Precision/Recall), CI/CD supply-chain hardening (`zizmor`, CodeQL), CSP/DOM security |
 | Hardening and risk | Security baselines and audits, vulnerability scanning, patch programs, risk-based prioritisation |
 | Infrastructure | Windows Server, networking and firewalls, VLANs and VPNs, virtualisation, backup and disaster recovery |
 | Cloud | Azure (VNets, NSGs, Private Endpoints, Key Vault), tenant and on-prem-to-cloud migrations, Cloudflare Workers |
 | Code | Python, JavaScript, Java, Node/Express, Vue, Flutter/Dart, R, GitHub Actions |
+
+## Credentials
+
+- **M.S. Cybersecurity and Information Assurance**, Western Governors University
+- **B.Sc. Computer Science**, Ontario Tech University
+- **Certifications:** CompTIA PenTest+ · CompTIA CySA+ · CompTIA Security+ · CompTIA Network+ · CompTIA A+ · ISC2 CC · Google Cybersecurity Professional
 
 ## Featured work
 
@@ -65,12 +72,19 @@ Most of my day job happens inside client tenants I can't publish. These are the 
 ### [MSP, Cloud & Security Automation Suite](https://github.com/Kaathihan/msp-command-center)
 
 **Problem:** MSP and security operations teams lose hours stitching together ad-hoc scripts for endpoint triage, DNS/email-auth cutovers, Entra ID permission audits, backup restore verification, and CI/CD egress monitoring.\
-**What I built:** A cross-platform (Linux, macOS, Windows) Python toolkit and three self-hosted web applications—all hardened with strict CSP headers, DOM-safe rendering, SHA-pinned GitHub Actions, CodeQL, Dependabot, and `zizmor`-verified workflows:
-- **Flagship Web Apps:** [MSP Command Center](https://github.com/Kaathihan/msp-command-center) (unified multi-client dashboard & IAM graph), [Zero-Trust Workbench](https://github.com/Kaathihan/zt-workbench) (guided offboarding/incident playbooks with approval gates & hash-chained audit logs), and [MCP Inspector Studio](https://github.com/Kaathihan/mcp-inspector-studio) (local-first AI agent/MCP execution graph & replay debugger).
+**What I built:** A cross-platform (Linux, macOS, Windows) suite of 15 modular CLI tools and 3 self-hosted web applications covering Blue/Red/Purple Team operations, cloud drift remediation, and zero-trust MSP workflows:
+- **Flagship Web Apps:** [MSP Command Center](https://github.com/Kaathihan/msp-command-center) (multi-client dashboard & IAM graph), [Zero-Trust Workbench](https://github.com/Kaathihan/zt-workbench) (approval-gated playbooks & SHA-256 hash-chained audit logs), and [MCP Inspector Studio](https://github.com/Kaathihan/mcp-inspector-studio) (agent execution waterfall & replay debugger).
 - **Blue, Red & Purple Team:** [blue-kql-hunt](https://github.com/Kaathihan/blue-kql-hunt) (M365/Entra BEC & AiTM detection + read-only Graph triage), [red-ad-probe](https://github.com/Kaathihan/red-ad-probe) (authorized external & Entra attack-surface prober), and [purple-replay](https://github.com/Kaathihan/purple-replay) (detection-as-code Precision/Recall & MITRE ATT&CK coverage validator).
-- **Identity, Cloud & Supply Chain:** [iam-blast](https://github.com/Kaathihan/iam-blast) (Entra/AD privilege-escalation path finder), [runner-guard](https://github.com/Kaathihan/runner-guard) (CI/CD egress proxy & credential-access monitor), [cloud-drift-diff](https://github.com/Kaathihan/cloud-drift-diff) (multi-cloud RFC 6902 drift remediation), [restore-prove](https://github.com/Kaathihan/restore-prove) (Ed25519-signed Proof-of-Restore runner), and [msp-evidence](https://github.com/Kaathihan/msp-evidence) (CIS v8 / HIPAA / NIST CSF 2.0 evidence collector).
-- **Operations & Diagnostics:** [msp-snap](https://github.com/Kaathihan/msp-snap), [dns-flightcheck](https://github.com/Kaathihan/dns-flightcheck), [cutover-ops](https://github.com/Kaathihan/cutover-ops), [runbook-ops](https://github.com/Kaathihan/runbook-ops), [ticket-triage-sim](https://github.com/Kaathihan/ticket-triage-sim), [mcp-trace](https://github.com/Kaathihan/mcp-trace), and [cow-db-branch](https://github.com/Kaathihan/cow-db-branch).
 
+<details>
+<summary>12 modular MSP, Cloud &amp; Infra CLI tools</summary>
+
+- **Identity, Cloud & Supply Chain:** [iam-blast](https://github.com/Kaathihan/iam-blast) (Entra/AD escalation path finder), [runner-guard](https://github.com/Kaathihan/runner-guard) (CI/CD egress proxy & credential-access monitor), [cloud-drift-diff](https://github.com/Kaathihan/cloud-drift-diff) (multi-cloud RFC 6902 drift patches), [restore-prove](https://github.com/Kaathihan/restore-prove) (Ed25519-signed Proof-of-Restore runner), and [msp-evidence](https://github.com/Kaathihan/msp-evidence) (CIS v8 / HIPAA / NIST CSF 2.0 evidence collector).
+- **Operations & Diagnostics:** [msp-snap](https://github.com/Kaathihan/msp-snap) (PII-redacted endpoint flight recorder), [dns-flightcheck](https://github.com/Kaathihan/dns-flightcheck) (RFC 7208 SPF & cutover validator), [cutover-ops](https://github.com/Kaathihan/cutover-ops) (pre/post-cutover regression validator), [runbook-ops](https://github.com/Kaathihan/runbook-ops) (idempotent runbook engine), [ticket-triage-sim](https://github.com/Kaathihan/ticket-triage-sim) (SLA breach & routing simulator), [mcp-trace](https://github.com/Kaathihan/mcp-trace) (stdio JSON-RPC proxy & replay), and [cow-db-branch](https://github.com/Kaathihan/cow-db-branch) (APFS/reflink CoW local DB branching).
+
+</details>
+
+**Result:** 230+ cross-platform tests passing in CI (`ubuntu-latest` + `windows-latest`), 0 CodeQL/Dependabot alerts, 0 `zizmor --persona=pedantic` findings, and strict CSP + DOM-safe UIs across all web apps.\
 **Stack:** Python 3.11+, SQLite, Ed25519/SHA-256, JSON-RPC, GitHub Actions, CodeQL
 
 <details>
@@ -82,14 +96,6 @@ Most of my day job happens inside client tenants I can't publish. These are the 
 - [Renewable energy in R](https://github.com/Kaathihan/Data-Manipulation-Using-R): World Bank data reshaped and mapped with tidyverse and sf.
 
 </details>
-
-## Credentials
-
-- M.S. Cybersecurity and Information Assurance, Western Governors University
-- B.Sc. Computer Science, Ontario Tech University
-- CompTIA PenTest+ · CompTIA CySA+ · CompTIA Security+ · CompTIA Network+ · CompTIA A+
-- ISC2 Certified in Cybersecurity (CC)
-- Google Cybersecurity Professional Certificate
 
 ## Recently pushed
 
