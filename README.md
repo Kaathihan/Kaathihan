@@ -62,6 +62,16 @@ Most of my day job happens inside client tenants I can't publish. These are the 
 **What I did:** I built a no-build, offline browser arcade with spoken prompts and quietly adaptive maths. For private family hosting it runs behind my own Cloudflare Worker with a passcode gate, HttpOnly/Secure cookies, timing-safe token checks and security headers. Unit and headless-browser tests run on every push.\
 **Stack:** JavaScript (Canvas, Web Audio), Cloudflare Workers + KV, Python tooling
 
+### [MSP, Cloud & Security Automation Suite](https://github.com/Kaathihan/msp-command-center)
+
+**Problem:** MSP and security operations teams lose hours stitching together ad-hoc scripts for endpoint triage, DNS/email-auth cutovers, Entra ID permission audits, backup restore verification, and CI/CD egress monitoring.\
+**What I built:** A cross-platform (Linux, macOS, Windows) Python toolkit and three self-hosted web applications—all hardened with strict CSP headers, DOM-safe rendering, SHA-pinned GitHub Actions, CodeQL, Dependabot, and `zizmor`-verified workflows:
+- **Flagship Web Apps:** [MSP Command Center](https://github.com/Kaathihan/msp-command-center) (unified multi-client dashboard & IAM graph), [Zero-Trust Workbench](https://github.com/Kaathihan/zt-workbench) (guided offboarding/incident playbooks with approval gates & hash-chained audit logs), and [MCP Inspector Studio](https://github.com/Kaathihan/mcp-inspector-studio) (local-first AI agent/MCP execution graph & replay debugger).
+- **Identity, Cloud & Supply Chain:** [iam-blast](https://github.com/Kaathihan/iam-blast) (Entra/AD privilege-escalation path finder), [runner-guard](https://github.com/Kaathihan/runner-guard) (CI/CD egress proxy & credential-access monitor), [cloud-drift-diff](https://github.com/Kaathihan/cloud-drift-diff) (multi-cloud RFC 6902 drift remediation), [restore-prove](https://github.com/Kaathihan/restore-prove) (Ed25519-signed Proof-of-Restore runner), and [msp-evidence](https://github.com/Kaathihan/msp-evidence) (CIS v8 / HIPAA / NIST CSF 2.0 evidence collector).
+- **Operations & Diagnostics:** [msp-snap](https://github.com/Kaathihan/msp-snap), [dns-flightcheck](https://github.com/Kaathihan/dns-flightcheck), [cutover-ops](https://github.com/Kaathihan/cutover-ops), [runbook-ops](https://github.com/Kaathihan/runbook-ops), [ticket-triage-sim](https://github.com/Kaathihan/ticket-triage-sim), [mcp-trace](https://github.com/Kaathihan/mcp-trace), and [cow-db-branch](https://github.com/Kaathihan/cow-db-branch).
+
+**Stack:** Python 3.11+, SQLite, Ed25519/SHA-256, JSON-RPC, GitHub Actions, CodeQL
+
 <details>
 <summary>Other projects</summary>
 
@@ -76,6 +86,8 @@ Most of my day job happens inside client tenants I can't publish. These are the 
 
 - M.S. Cybersecurity and Information Assurance, Western Governors University
 - B.Sc. Computer Science, Ontario Tech University
+- CompTIA PenTest+ · CompTIA CySA+ · CompTIA Security+ · CompTIA Network+ · CompTIA A+
+- ISC2 Certified in Cybersecurity (CC)
 - Google Cybersecurity Professional Certificate
 
 ## Recently pushed
