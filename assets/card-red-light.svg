@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="136" viewBox="0 0 280 136" role="img" aria-labelledby="t d">
+  <title id="t">red-ad-probe — Red Team Exposure</title>
+  <desc id="d">Authorized external and Entra ID attack-surface exposure prober.</desc>
+  <style>
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+    .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .tag { font-size: 10.5px; font-weight: 700; letter-spacing: 0.5px; fill: #cf222e; }
+    .title { font-size: 15px; font-weight: 700; fill: #1f2328; }
+    .desc { font-size: 12px; fill: #656d76; }
+    .foot { font-size: 11px; fill: #656d76; }
+  </style>
+  <rect x="0.5" y="0.5" width="279" height="135" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+  <path d="M 1 8.5 A 7.5 7.5 0 0 1 8.5 1 L 271.5 1 A 7.5 7.5 0 0 1 279 8.5 L 279 32 L 1 32 Z" fill="#f6f8fa"/>
+  <line x1="1" y1="32" x2="279" y2="32" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="18" cy="16" r="3.5" fill="#cf222e"/>
+  <text x="29" y="19.5" class="mono tag">RED TEAM · EXPOSE</text>
+  <text x="262" y="19.5" class="mono foot" text-anchor="end">-&gt;</text>
+
+  <text x="18" y="57" class="mono title">red-ad-probe</text>
+  <text x="18" y="79" class="sans desc">Authorized external &amp; Entra ID</text>
+  <text x="18" y="96" class="sans desc">attack-surface exposure prober.</text>
+  <text x="18" y="120" class="mono foot">Entra ID · DNS · Auth Surface</text>
+</svg>

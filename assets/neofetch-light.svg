@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" role="img" aria-labelledby="t d">
+  <title id="t">kaathihan@sec-ops — Operator Profile</title>
+  <desc id="d">Neofetch-style operator card for Kaathihan Luxmachandran: M.S. Cybersecurity (WGU), B.Sc. CS, PenTest+, CySA+, Sec+, Net+, A+, ISC2 CC, Entra ID, Sentinel/KQL, M365, Azure, AppSec.</desc>
+  <style>
+    text { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 13px; fill: #1f2328; }
+    .user { font-size: 15px; font-weight: 700; fill: #0969da; }
+    .at { font-size: 15px; fill: #656d76; }
+    .host { font-size: 15px; font-weight: 700; fill: #1a7f37; }
+    .key { font-weight: 700; fill: #656d76; }
+    .val { fill: #1f2328; }
+    .sub { font-size: 11px; fill: #656d76; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="879" height="209" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+
+  <!-- Left column: geometric terminal shield sigil -->
+  <rect x="20" y="20" width="164" height="170" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <path d="M 102 44 L 146 60 L 146 100 C 146 128 126 146 102 156 C 78 146 58 128 58 100 L 58 60 Z" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+  <path d="M 102 53 L 137 66 L 137 99 C 137 121 121 136 102 145 C 83 136 67 121 67 99 L 67 66 Z" fill="none" stroke="#0969da" stroke-opacity="0.65" stroke-width="1.2"/>
+  <path d="M 85 90 L 97 99 L 85 108" fill="none" stroke="#1a7f37" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="102" y1="108" x2="117" y2="108" stroke="#1a7f37" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- Neofetch palette strip -->
+  <rect x="54" y="170" width="14" height="6" rx="1.5" fill="#1a7f37"/>
+  <rect x="71" y="170" width="14" height="6" rx="1.5" fill="#0969da"/>
+  <rect x="88" y="170" width="14" height="6" rx="1.5" fill="#8250df"/>
+  <rect x="105" y="170" width="14" height="6" rx="1.5" fill="#9a6700"/>
+  <rect x="122" y="170" width="14" height="6" rx="1.5" fill="#cf222e"/>
+  <rect x="139" y="170" width="14" height="6" rx="1.5" fill="#656d76"/>
+
+  <!-- Right column: operator metadata -->
+  <text x="208" y="42"><tspan class="user">kaathihan</tspan><tspan class="at">@</tspan><tspan class="host">sec-ops</tspan></text>
+  <line x1="208" y1="56" x2="856" y2="56" stroke="#d0d7de" stroke-width="1"/>
+
+  <text x="208" y="84" class="key">Degree</text>
+  <text x="292" y="84" class="val">M.S. Cybersecurity (WGU) · B.Sc. CS</text>
+
+  <text x="208" y="112" class="key">Certs</text>
+  <text x="292" y="112" class="val">PenTest+ · CySA+ · Sec+ · Net+ · A+ · ISC2 CC</text>
+
+  <text x="208" y="140" class="key">Domain</text>
+  <text x="292" y="140" class="val">Entra ID · Sentinel/KQL · M365 · Azure · AppSec</text>
+
+  <text x="208" y="168" class="key">Stack</text>
+  <text x="292" y="168" class="val">Python 3.11+ · JS/Node · Java · SQLite · CI/CD</text>
+
+  <text x="208" y="191" class="sub">focus: incident-response · hardening-baselines · detection-as-code</text>
+</svg>

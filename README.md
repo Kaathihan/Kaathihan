@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Kaathihan Luxmachandran. A Sentinel query on an Azure honeynet returns 271 incidents while exposed and 0 after hardening." src="assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/soc-console-dark.svg">
+  <img alt="kaathihan@sec-ops — sentinel-triage: ALL SYSTEMS HARDENED. AZURE-SOC 271 to 0, APPSEC 23 advisories to 0, SUITE 18 tools 230+ tests PASS, 0 CodeQL, 0 zizmor." src="assets/soc-console-light.svg" width="100%">
 </picture>
 
 I started out writing software. Security kept pulling me in, so I moved into IT support at managed service providers. I worked my way up to senior there, and now I spend my time on cybersecurity. That covers incident response, hardening, and keeping identity, email and endpoints locked down across cloud, Microsoft 365 and on-prem.
@@ -8,6 +8,13 @@ I started out writing software. Security kept pulling me in, so I moved into IT 
 Because I've worked with MSP clients in many different industries, I've seen how organisations actually get compromised, and I've had to clean it up on their real infrastructure, not just in a lab. I also research attacks on my own time and test what I learn in environments I build myself.
 
 [LinkedIn](https://www.linkedin.com/in/kaathihan/)
+
+## Operator profile
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/neofetch-dark.svg">
+  <img alt="kaathihan@sec-ops operator profile: M.S. Cybersecurity (WGU), B.Sc. CS, PenTest+, CySA+, Sec+, Net+, A+, ISC2 CC, Entra ID, Sentinel/KQL, M365, Azure, AppSec." src="assets/neofetch-light.svg" width="100%">
+</picture>
 
 ## How I got here
 
@@ -32,6 +39,56 @@ init        B.Sc. Computer Science; Java, web, mobile and data projects
 | Infrastructure | Windows Server, networking and firewalls, VLANs and VPNs, virtualisation, backup and disaster recovery |
 | Cloud | Azure (VNets, NSGs, Private Endpoints, Key Vault), tenant and on-prem-to-cloud migrations, Cloudflare Workers |
 | Code | Python, JavaScript, Java, Node/Express, Vue, Flutter/Dart, R, GitHub Actions |
+
+## Hardening ledger
+
+| Target | Before | After | Verification |
+| --- | --- | --- | --- |
+| [Azure SOC + Honeynet](https://github.com/Kaathihan/Azure-SOC-HoneyNet) | 271 Sentinel incidents · 490 malicious flows · 10,345 syslog | 0 incidents · 0 flows · 23 syslog | NSGs, host firewalls, Private Endpoints, KQL |
+| [MSP & Security Suite](https://github.com/Kaathihan/msp-command-center) | Fragmented ad-hoc scripts & manual triage | 230+ tests PASS · 0 CodeQL · 0 `zizmor` | Cross-platform CI (`ubuntu` + `windows`), strict CSP |
+| [Post-It (MEVN)](https://github.com/Kaathihan/Web-App-Development) | 23 advisories (2 critical) · unauth delete · `/users` hash leak | 0 advisories · 10 MongoDB regression tests | Session ownership checks, Helmet CSP, rate limiting |
+| [Anonymous Chat v2](https://github.com/Kaathihan/Anonymous-Chat-Software) | Plaintext TCP · blocking accept-loop DoS | TLS 1.3 enforced · TLS 1.2 & plaintext refused | JSSE cert checks, off-loop handshake, smoke tests |
+
+**How I build & audit:**
+1. **Baseline first:** run the workload exposed or unhardened in a controlled lab and capture real telemetry before changing anything.
+2. **Enforce in code & CI:** lock down identity, transport, CSP, and dependencies, then gate merges on `CodeQL`, `zizmor --persona=pedantic`, and regression tests.
+3. **Prove the delta:** re-run the same attack surface or query window and keep only the controls that measurably drop risk.
+
+## End-to-end security pipeline
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg">
+  <img alt="5-stage security pipeline: 1. red-ad-probe (Expose) to 2. blue-kql-hunt (Detect) to 3. purple-replay (Validate) to 4. zt-workbench (Contain) to 5. msp-evidence (Prove)." src="assets/pipeline-light.svg" width="100%">
+</picture>
+
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://github.com/Kaathihan/blue-kql-hunt">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-blue-dark.svg">
+          <img alt="blue-kql-hunt: M365 and Entra BEC / AiTM detection with read-only Microsoft Graph triage" src="assets/card-blue-light.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://github.com/Kaathihan/red-ad-probe">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-red-dark.svg">
+          <img alt="red-ad-probe: Authorized external and Entra ID attack-surface exposure prober" src="assets/card-red-light.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://github.com/Kaathihan/purple-replay">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-purple-dark.svg">
+          <img alt="purple-replay: Detection-as-code Precision/Recall and MITRE ATT&amp;CK coverage validator" src="assets/card-purple-light.svg" width="100%">
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ## Credentials
 

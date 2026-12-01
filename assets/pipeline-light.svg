@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="130" viewBox="0 0 880 130" role="img" aria-labelledby="t d">
+  <title id="t">End-to-end security operations pipeline</title>
+  <desc id="d">5-stage pipeline: 1. red-ad-probe (Expose) to 2. blue-kql-hunt (Detect) to 3. purple-replay (Validate) to 4. zt-workbench (Contain) to 5. msp-evidence (Prove).</desc>
+  <style>
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+    .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .stage { font-size: 10.5px; font-weight: 700; letter-spacing: 0.5px; }
+    .tool { font-size: 13px; font-weight: 700; fill: #1f2328; }
+    .sub { font-size: 11px; fill: #656d76; }
+    .s1 { fill: #cf222e; }
+    .s2 { fill: #0969da; }
+    .s3 { fill: #8250df; }
+    .s4 { fill: #9a6700; }
+    .s5 { fill: #1a7f37; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="879" height="129" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+
+  <!-- Stage 1 -->
+  <rect x="20" y="24" width="148" height="82" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="94" y="46" class="mono stage s1" text-anchor="middle">1 · EXPOSE</text>
+  <text x="94" y="69" class="mono tool" text-anchor="middle">red-ad-probe</text>
+  <text x="94" y="89" class="sans sub" text-anchor="middle">Attack surface</text>
+
+  <path d="M 173 65 L 188 65 M 184 61 L 188 65 L 184 69" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 2 -->
+  <rect x="193" y="24" width="148" height="82" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="267" y="46" class="mono stage s2" text-anchor="middle">2 · DETECT</text>
+  <text x="267" y="69" class="mono tool" text-anchor="middle">blue-kql-hunt</text>
+  <text x="267" y="89" class="sans sub" text-anchor="middle">KQL + Graph triage</text>
+
+  <path d="M 346 65 L 361 65 M 357 61 L 361 65 L 357 69" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 3 -->
+  <rect x="366" y="24" width="148" height="82" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="440" y="46" class="mono stage s3" text-anchor="middle">3 · VALIDATE</text>
+  <text x="440" y="69" class="mono tool" text-anchor="middle">purple-replay</text>
+  <text x="440" y="89" class="sans sub" text-anchor="middle">ATT&amp;CK Precision</text>
+
+  <path d="M 519 65 L 534 65 M 530 61 L 534 65 L 530 69" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 4 -->
+  <rect x="539" y="24" width="148" height="82" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="613" y="46" class="mono stage s4" text-anchor="middle">4 · CONTAIN</text>
+  <text x="613" y="69" class="mono tool" text-anchor="middle">zt-workbench</text>
+  <text x="613" y="89" class="sans sub" text-anchor="middle">Gated playbooks</text>
+
+  <path d="M 692 65 L 707 65 M 703 61 L 707 65 L 703 69" fill="none" stroke="#8c959f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 5 -->
+  <rect x="712" y="24" width="148" height="82" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="786" y="46" class="mono stage s5" text-anchor="middle">5 · PROVE</text>
+  <text x="786" y="69" class="mono tool" text-anchor="middle">msp-evidence</text>
+  <text x="786" y="89" class="sans sub" text-anchor="middle">CIS / NIST proof</text>
+</svg>
