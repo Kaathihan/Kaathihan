@@ -13,7 +13,7 @@ Because I've worked with MSP clients in many different industries, I've seen how
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/neofetch-dark.svg">
-  <img alt="kaathihan@sec-ops operator profile: M.S. Cybersecurity (WGU), B.Sc. CS, PenTest+, CySA+, Sec+, Net+, A+, ISC2 CC, Entra ID, Sentinel/KQL, M365, Azure, AppSec." src="assets/neofetch-light.svg" width="100%">
+  <img alt="kaathihan@sec-ops operator profile: M.S. in Cybersecurity and Information Assurance, B.S. Computer Science, PenTest+, CySA+, Sec+, Net+, A+, ISC2 CC, Entra ID, Sentinel/KQL, M365, Azure, AppSec." src="assets/neofetch-light.svg" width="100%">
 </picture>
 
 ## How I got here
