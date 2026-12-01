@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" role="img" aria-labelledby="t d">
   <title id="t">kaathihan@sec-ops — Operator Profile</title>
-  <desc id="d">Neofetch-style operator card for Kaathihan Luxmachandran: M.S. Cybersecurity (WGU), B.Sc. CS, PenTest+, CySA+, Sec+, Net+, A+, ISC2 CC, Entra ID, Sentinel/KQL, M365, Azure, AppSec.</desc>
+  <desc id="d">Neofetch-style operator card for Kaathihan Luxmachandran: M.S in Cybersecurity, B.S in Comp Sci, SecurityX (CASP+), PenTest+, CySA+, Sec+, Net+, A+, ISC2 CC, Entra ID, Sentinel/KQL, M365, Azure, AppSec.</desc>
   <style>
     text { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 13px; fill: #e6edf3; }
     .user { font-size: 15px; font-weight: 700; fill: #58a6ff; }
@@ -33,10 +33,10 @@
   <line x1="208" y1="56" x2="856" y2="56" stroke="#30363d" stroke-width="1"/>
 
   <text x="208" y="84" class="key">Degree</text>
-  <text x="292" y="84" class="val">M.S. Cybersecurity (WGU) · B.Sc. CS</text>
+  <text x="292" y="84" class="val">M.S in Cybersecurity · B.S in Comp Sci</text>
 
   <text x="208" y="112" class="key">Certs</text>
-  <text x="292" y="112" class="val">PenTest+ · CySA+ · Sec+ · Net+ · A+ · ISC2 CC</text>
+  <text x="292" y="112" class="val">SecurityX (CASP+) · PenTest+ · CySA+ · Sec+ · Net+ · A+ · ISC2 CC</text>
 
   <text x="208" y="140" class="key">Domain</text>
   <text x="292" y="140" class="val">Entra ID · Sentinel/KQL · M365 · Azure · AppSec</text>
