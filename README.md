@@ -50,6 +50,24 @@ Most of my day job happens inside client tenants I can't publish. These are the 
 **Result:** Sentinel incidents went from 271 to 0, malicious inbound flows from 490 to 0, and Linux syslog volume from 10,345 events to 23.\
 **Stack:** Microsoft Sentinel, KQL, Log Analytics, Defender for Cloud, NSGs, Private Endpoints, Key Vault
 
+### [MSP, Cloud & Security Automation Suite](https://github.com/Kaathihan/msp-command-center)
+
+**Problem:** MSP and security operations teams lose hours stitching together ad-hoc scripts for endpoint triage, DNS/email-auth cutovers, Entra ID permission audits, backup restore verification, and CI/CD egress monitoring.\
+**What I built:** A cross-platform (Linux, macOS, Windows) suite of 15 modular CLI tools and 3 self-hosted web applications covering Blue/Red/Purple Team operations, cloud drift remediation, and zero-trust MSP workflows:
+- **Flagship Web Apps:** [MSP Command Center](https://github.com/Kaathihan/msp-command-center) (multi-client dashboard & IAM graph), [Zero-Trust Workbench](https://github.com/Kaathihan/zt-workbench) (approval-gated playbooks & SHA-256 hash-chained audit logs), and [MCP Inspector Studio](https://github.com/Kaathihan/mcp-inspector-studio) (agent execution waterfall & replay debugger).
+- **Blue, Red & Purple Team:** [blue-kql-hunt](https://github.com/Kaathihan/blue-kql-hunt) (M365/Entra BEC & AiTM detection + read-only Graph triage), [red-ad-probe](https://github.com/Kaathihan/red-ad-probe) (authorized external & Entra attack-surface prober), and [purple-replay](https://github.com/Kaathihan/purple-replay) (detection-as-code Precision/Recall & MITRE ATT&CK coverage validator).
+
+<details>
+<summary>12 modular MSP, Cloud &amp; Infra CLI tools</summary>
+
+- **Identity, Cloud & Supply Chain:** [iam-blast](https://github.com/Kaathihan/iam-blast) (Entra/AD escalation path finder), [runner-guard](https://github.com/Kaathihan/runner-guard) (CI/CD egress proxy & credential-access monitor), [cloud-drift-diff](https://github.com/Kaathihan/cloud-drift-diff) (multi-cloud RFC 6902 drift patches), [restore-prove](https://github.com/Kaathihan/restore-prove) (Ed25519-signed Proof-of-Restore runner), and [msp-evidence](https://github.com/Kaathihan/msp-evidence) (CIS v8 / HIPAA / NIST CSF 2.0 evidence collector).
+- **Operations & Diagnostics:** [msp-snap](https://github.com/Kaathihan/msp-snap) (PII-redacted endpoint flight recorder), [dns-flightcheck](https://github.com/Kaathihan/dns-flightcheck) (RFC 7208 SPF & cutover validator), [cutover-ops](https://github.com/Kaathihan/cutover-ops) (pre/post-cutover regression validator), [runbook-ops](https://github.com/Kaathihan/runbook-ops) (idempotent runbook engine), [ticket-triage-sim](https://github.com/Kaathihan/ticket-triage-sim) (SLA breach & routing simulator), [mcp-trace](https://github.com/Kaathihan/mcp-trace) (stdio JSON-RPC proxy & replay), and [cow-db-branch](https://github.com/Kaathihan/cow-db-branch) (APFS/reflink CoW local DB branching).
+
+</details>
+
+**Result:** 230+ cross-platform tests passing in CI (`ubuntu-latest` + `windows-latest`), 0 CodeQL/Dependabot alerts, 0 `zizmor --persona=pedantic` findings, and strict CSP + DOM-safe UIs across all web apps.\
+**Stack:** Python 3.11+, SQLite, Ed25519/SHA-256, JSON-RPC, GitHub Actions, CodeQL
+
 ### [Post-It: auditing my own web app](https://github.com/Kaathihan/Web-App-Development)
 
 **Problem:** a university MEVN social app I helped build, reviewed years later the way I'd review a client's app.\
@@ -68,24 +86,6 @@ Most of my day job happens inside client tenants I can't publish. These are the 
 **Problem:** my niece can't read yet, and she tunes out anything that feels like homework.\
 **What I did:** I built a no-build, offline browser arcade with spoken prompts and quietly adaptive maths. For private family hosting it runs behind my own Cloudflare Worker with a passcode gate, HttpOnly/Secure cookies, timing-safe token checks and security headers. Unit and headless-browser tests run on every push.\
 **Stack:** JavaScript (Canvas, Web Audio), Cloudflare Workers + KV, Python tooling
-
-### [MSP, Cloud & Security Automation Suite](https://github.com/Kaathihan/msp-command-center)
-
-**Problem:** MSP and security operations teams lose hours stitching together ad-hoc scripts for endpoint triage, DNS/email-auth cutovers, Entra ID permission audits, backup restore verification, and CI/CD egress monitoring.\
-**What I built:** A cross-platform (Linux, macOS, Windows) suite of 15 modular CLI tools and 3 self-hosted web applications covering Blue/Red/Purple Team operations, cloud drift remediation, and zero-trust MSP workflows:
-- **Flagship Web Apps:** [MSP Command Center](https://github.com/Kaathihan/msp-command-center) (multi-client dashboard & IAM graph), [Zero-Trust Workbench](https://github.com/Kaathihan/zt-workbench) (approval-gated playbooks & SHA-256 hash-chained audit logs), and [MCP Inspector Studio](https://github.com/Kaathihan/mcp-inspector-studio) (agent execution waterfall & replay debugger).
-- **Blue, Red & Purple Team:** [blue-kql-hunt](https://github.com/Kaathihan/blue-kql-hunt) (M365/Entra BEC & AiTM detection + read-only Graph triage), [red-ad-probe](https://github.com/Kaathihan/red-ad-probe) (authorized external & Entra attack-surface prober), and [purple-replay](https://github.com/Kaathihan/purple-replay) (detection-as-code Precision/Recall & MITRE ATT&CK coverage validator).
-
-<details>
-<summary>12 modular MSP, Cloud &amp; Infra CLI tools</summary>
-
-- **Identity, Cloud & Supply Chain:** [iam-blast](https://github.com/Kaathihan/iam-blast) (Entra/AD escalation path finder), [runner-guard](https://github.com/Kaathihan/runner-guard) (CI/CD egress proxy & credential-access monitor), [cloud-drift-diff](https://github.com/Kaathihan/cloud-drift-diff) (multi-cloud RFC 6902 drift patches), [restore-prove](https://github.com/Kaathihan/restore-prove) (Ed25519-signed Proof-of-Restore runner), and [msp-evidence](https://github.com/Kaathihan/msp-evidence) (CIS v8 / HIPAA / NIST CSF 2.0 evidence collector).
-- **Operations & Diagnostics:** [msp-snap](https://github.com/Kaathihan/msp-snap) (PII-redacted endpoint flight recorder), [dns-flightcheck](https://github.com/Kaathihan/dns-flightcheck) (RFC 7208 SPF & cutover validator), [cutover-ops](https://github.com/Kaathihan/cutover-ops) (pre/post-cutover regression validator), [runbook-ops](https://github.com/Kaathihan/runbook-ops) (idempotent runbook engine), [ticket-triage-sim](https://github.com/Kaathihan/ticket-triage-sim) (SLA breach & routing simulator), [mcp-trace](https://github.com/Kaathihan/mcp-trace) (stdio JSON-RPC proxy & replay), and [cow-db-branch](https://github.com/Kaathihan/cow-db-branch) (APFS/reflink CoW local DB branching).
-
-</details>
-
-**Result:** 230+ cross-platform tests passing in CI (`ubuntu-latest` + `windows-latest`), 0 CodeQL/Dependabot alerts, 0 `zizmor --persona=pedantic` findings, and strict CSP + DOM-safe UIs across all web apps.\
-**Stack:** Python 3.11+, SQLite, Ed25519/SHA-256, JSON-RPC, GitHub Actions, CodeQL
 
 <details>
 <summary>Other projects</summary>
