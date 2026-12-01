@@ -39,30 +39,36 @@ Most of my day job happens inside client tenants I can't publish. These are the 
 ### [Azure SOC + Honeynet](https://github.com/Kaathihan/Azure-SOC-HoneyNet)
 
 **Problem:** what does leaving cloud resources open to the internet actually cost?\
-**What I did:** I built a honeynet of 2 Windows VMs, a Linux VM, Key Vault and Storage, all logging into Log Analytics with Microsoft Sentinel on top. I ran it fully exposed for 24 hours, then locked it down with NSGs, host firewalls and Private Endpoints and ran it for another 24.\
+**What I did:** I built a honeynet of 2 Windows VMs, a Linux VM, Key Vault and Storage, all logging into Log Analytics with Microsoft Sentinel on top. I ran it fully exposed for 24 hours, then locked it down with NSGs, host firewalls and Private Endpoints and ran it for another 24. The KQL behind every metric and attack map is in the repo.\
 **Result:** Sentinel incidents went from 271 to 0, malicious inbound flows from 490 to 0, and Linux syslog volume from 10,345 events to 23.\
-**Stack:** Microsoft Sentinel, Log Analytics, Defender for Cloud, NSGs, Private Endpoints, Key Vault
+**Stack:** Microsoft Sentinel, KQL, Log Analytics, Defender for Cloud, NSGs, Private Endpoints, Key Vault
 
-### [Hoppy Critters](https://github.com/Kaathihan/Hoppy-Critters)
+### [Post-It: auditing my own web app](https://github.com/Kaathihan/Web-App-Development)
 
-**Problem:** my niece can't read yet, and she tunes out anything that feels like homework. I also wanted family members to be able to play it on their phones without it being public.\
-**What I did:** I built a no-build, offline browser arcade with spoken prompts and quietly adaptive maths. For family sharing it sits behind my own Cloudflare Worker with a passcode gate, HttpOnly/Secure cookies, timing-safe token checks, security headers and `noindex`. Secrets live in Worker bindings, never in the repo.\
-**Stack:** JavaScript (Canvas, Web Audio), Cloudflare Workers + KV, Python tooling, 9 unit test suites
+**Problem:** a university MEVN social app I helped build, reviewed years later the way I'd review a client's app.\
+**What I found:** anyone could delete any post without logging in, posts could be made as other users, `/users` handed out every bcrypt hash, the session secret was in source, and the server dependencies had 23 advisories (2 critical).\
+**What I did:** added session-based access control and ownership checks, removed the data exposure, set hardened cookies and session regeneration, a strict CSP with Helmet, and rate limiting. Production dependency advisories went to 0. Ten security regression tests run against MongoDB in CI, and the whole stack starts with `docker compose up`.\
+**Stack:** Node/Express, MongoDB, Vue 3, Passport, Helmet, Docker, GitHub Actions
 
-### [Anonymous Chat](https://github.com/Kaathihan/Anonymous-Chat-Software)
+### [Anonymous Chat v2](https://github.com/Kaathihan/Anonymous-Chat-Software)
 
-**Problem:** a university project on multi-client socket programming.\
-**What I did:** I built a threaded Java server with JavaFX clients, a shared room and direct messages. I've since added the Gradle build and CI it was missing, plus a plain list of its weak spots: no TLS, and identity is just a display name.\
-**Stack:** Java 17, JavaFX, TCP sockets, Gradle, GitHub Actions
+**Problem:** a course chat server that sent everything in plaintext, where one silent client could block every new connection.\
+**What I did:** moved it to TLS 1.3 with certificate checks, took the handshake off the accept loop, added line limits, validated names and a strict message parser, and wrote a smoke test. The test proves TLS 1.2 and plaintext are refused and checks each fix, including that it catches the old DoS if it comes back.\
+**Stack:** Java 17, JSSE (TLS 1.3), JavaFX, Gradle, OpenSSL, GitHub Actions
+
+### [Hoppy Critters](https://github.com/Kaathihan/Hoppy-Critters) · [play it](https://kaathihan.github.io/Hoppy-Critters/)
+
+**Problem:** my niece can't read yet, and she tunes out anything that feels like homework.\
+**What I did:** I built a no-build, offline browser arcade with spoken prompts and quietly adaptive maths. For private family hosting it runs behind my own Cloudflare Worker with a passcode gate, HttpOnly/Secure cookies, timing-safe token checks and security headers. Unit and headless-browser tests run on every push.\
+**Stack:** JavaScript (Canvas, Web Audio), Cloudflare Workers + KV, Python tooling
 
 <details>
 <summary>Other projects</summary>
 
 - [Phonics Critters](https://github.com/Kaathihan/Phonics-Critters): companion letter-sounds game, tap-first with an optional mic. JavaScript, Web Audio.
-- [Post-It](https://github.com/Kaathihan/Web-App-Development): social posting app, team project. Vue 3, Express, Passport, MongoDB, DigitalOcean.
+- [Fantasy football analysis](https://github.com/Kaathihan/Yearly-Fantasy-Football-Analysis): volume and volatility across NFL seasons. Updated to run on pandas 3, with CI that runs every cell monthly.
 - [EasyMed](https://github.com/Kaathihan/EasyMed): medication reminder app, team project. Flutter, Firebase, Google Maps.
 - [Renewable energy in R](https://github.com/Kaathihan/Data-Manipulation-Using-R): World Bank data reshaped and mapped with tidyverse and sf.
-- [Fantasy football analysis](https://github.com/Kaathihan/Yearly-Fantasy-Football-Analysis): volume and volatility across NFL seasons with pandas and matplotlib.
 
 </details>
 
